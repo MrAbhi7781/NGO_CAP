@@ -1,0 +1,207 @@
+
+<mvc:View
+  controllerName="dashboard.controller.AdminDashboard"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  xmlns:table="sap.ui.table"
+  xmlns:viz="sap.viz.ui5.controls"
+  xmlns:viz.data="sap.viz.ui5.data"
+  xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+
+  <VBox class="sapUiSmallMargin">
+    
+    <!-- Header -->
+    <Title text="Super Admin Dashboard" level="H1" />
+
+    <!-- Export Button -->
+    <Button text="Export CSV" press="onExportCSV" icon="sap-icon://download" class="sapUiSmallMarginBottom" />
+    <HBox class="sapUiSmallMarginBottom">
+  <SearchField placeholder="Search by name..." liveChange="onSearch" />
+  <ComboBox selectionChange="onFilterGender">
+    <items >
+      <core:Item key="" text="All Genders" />
+      <core:Item key="Male" text="Male" />
+      <core:Item key="Female" text="Female" />
+    </items>
+  </ComboBox>
+</HBox>
+
+
+    <!-- User Table -->
+    <table:Table
+      id="userTable"
+      rows="{/Users}"
+      visibleRowCount="10"
+      selectionMode="None"
+      filter="Application"
+      class="sapUiResponsiveMargin"
+      >
+
+ <table:columns>
+  <table:Column>
+    <Label text="Name" />
+    <table:template>
+      <Text text="{name}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Date of Birth" />
+    <table:template>
+      <Text text="{dob}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Age" />
+    <table:template>
+      <Text text="{age}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Gender" />
+    <table:template>
+      <Text text="{gender}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Location" />
+    <table:template>
+      <Text text="{location}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Contact Number" />
+    <table:template>
+      <Text text="{contactNumber}" />
+    </table:template>
+  </table:Column>
+
+<table:Column>
+    <Label text="Email" />
+    <table:template>
+      <Text text="{email}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="ID Proof" />
+    <table:template>
+      <Text text="{idProof}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Marital Status" />
+    <table:template>
+      <Text text="{maritalStatus}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Family Members" />
+    <table:template>
+      <Text text="{familyMembers}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Occupation" />
+    <table:template>
+      <Text text="{occupation}" />
+    </table:template>
+  </table:Column>
+
+<table:Column>
+    <Label text="Monthly Income" />
+    <table:template>
+      <Text text="{income}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Education Level" />
+    <table:template>
+      <Text text="{education}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Joining As" />
+    <table:template>
+      <Text text="{joiningAs}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Support Needed" />
+    <table:template>
+      <Text text="{supportNeeded}" />
+    </table:template>
+  </table:Column>
+
+<table:Column>
+    <Label text="Languages Known" />
+    <table:template>
+      <Text text="{languages}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Skills" />
+    <table:template>
+      <Text text="{skills}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Availability" />
+    <table:template>
+      <Text text="{availability}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Emergency Contact Name" />
+    <table:template>
+      <Text text="{emergencyName}" />
+    </table:template>
+  </table:Column>
+
+<table:Column>
+    <Label text="Emergency Relation" />
+    <table:template>
+      <Text text="{emergencyRelation}" />
+    </table:template>
+  </table:Column>
+
+  <table:Column>
+    <Label text="Emergency Contact Number" />
+    <table:template>
+      <Text text="{emergencyContact}" />
+    </table:template>
+  </table:Column>
+
+ <table:Column>
+    <Label text="Interests" />
+    <table:template>
+      <Text text="{interests}" />
+    </table:template>
+  </table:Column>
+
+   </table:columns>
+   </table:Table>
+
+    <!-- Placeholder for Statistics -->
+    <Panel headerText="User Statistics" class="sapUiSmallMarginTop">
+      <Text text="(Charts and analytics will be added here)" />
+      
+    </Panel>
+   
+  </VBox>
+</mvc:View>
+

@@ -1,0 +1,42 @@
+<mvc:View controllerName="dashboard.controller.UserEntry"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+  <Page title="User Data Entry">
+    <content>
+      <VBox class="sapUiSmallMargin">
+      <!-- <Input id="name" placeholder="Name" />
+      <Input id="age" placeholder="Age" type="Number" />
+      <Input id="gender" placeholder="Gender" />
+      <Input id="location" placeholder="Location" />
+      <Input id="contact" placeholder="Contact Number" />
+      <Input id="skills" placeholder="Skills" />
+      <Input id="interests" placeholder="Interests" /> -->
+<Input id="name" placeholder="Full Name" />
+<Input id="dob" placeholder="Date of Birth" type="Date" />
+<Input id="age" placeholder="Age" type="Number" />
+<Input id="gender" placeholder="Gender" />
+<Input id="location" placeholder="Address with PIN" />
+<Input id="contactNumber" placeholder="Contact Number" />
+<Input id="email" placeholder="Email Address" />
+<Input id="idProof" placeholder="ID Proof" />
+<Input id="maritalStatus" placeholder="Marital Status" />
+<Input id="familyMembers" placeholder="Number of Family Members" type="Number" />
+<Input id="occupation" placeholder="Occupation" />
+<Input id="income" placeholder="Monthly Income" type="Number" />
+<Input id="education" placeholder="Education Level" />
+<Input id="joiningAs" placeholder="Joining As" />
+<TextArea id="supportNeeded" placeholder="Support Needed" />
+<Input id="languages" placeholder="Languages Known" />
+<Input id="skills" placeholder="Skills" />
+<Input id="availability" placeholder="Availability" />
+<Input id="emergencyName" placeholder="Emergency Contact Name" />
+<Input id="emergencyRelation" placeholder="Relationship" />
+<Input id="emergencyContact" placeholder="Emergency Contact Number" />
+<Input id="interests" placeholder="Interests" />
+
+      <Button text="Submit" press="onSubmit" />
+      <Button text="Update" press="onUpdate" />
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>

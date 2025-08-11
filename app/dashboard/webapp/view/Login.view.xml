@@ -1,0 +1,13 @@
+<mvc:View controllerName="dashboard.controller.Login"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+  <Page title="Login">
+    <content>
+      <VBox class="sapUiSmallMargin">
+        <Input id="username" placeholder="Username" />
+        <Input id="password" type="Password" placeholder="Password" />
+        <Button text="Login" press="onLogin" />
+      </VBox>
+    </content>
+  </Page>
+</mvc:View>
